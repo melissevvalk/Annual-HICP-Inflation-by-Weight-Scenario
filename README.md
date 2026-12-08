@@ -38,9 +38,3 @@ This project illustrates how different household consumption baskets lead to dif
 * The group weights are illustrative stylized scenarios rather than official household budget survey weights.
 * Index aggregation uses a fixed-weight weighted sum across 2-digit COICOP levels rather than annual chain-linking (`prc_hicp_inw`).
 * **Possible extensions:** Incorporate official Eurostat item weights (`prc_hicp_inw`), compare across multiple Eurozone countries, or switch to the 2026+ COICOP classification once full history is available.
-
-## How to Reproduce
-
-1. Install the required R packages:
-   ```r
-   install.packages(c("eurostat", "dplyr", "tidyr", "lubridate", "ggplot2"))
