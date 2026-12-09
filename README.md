@@ -28,7 +28,7 @@ This project illustrates how different household consumption baskets lead to dif
 
 ## Results
 
-![hicp_weight_scenarios_plot.png]
+![hicp_weight_scenarios_plot.png] 
 
 * Because `Low_Income` households allocate larger shares to food (`CP01`) and housing/energy (`CP04`), their simulated inflation spikes significantly higher during the 2022–2023 energy and food price surge compared to `High_Income` and `official_average`.
 * Full monthly comparison results are saved in `hicp_weight_scenarios_results.csv`.
